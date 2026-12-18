@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["3CT5PW3P28.com.AlanF.GlassWatch"],
+        "components": [
+          { "/": "/glasswatch/*", "comment": "Vuelta desde Meta AI (registro de los anteojos)" },
+          { "/": "/glasswatch", "comment": "Vuelta desde Meta AI (registro de los anteojos)" }
+        ]
+      }
+    ]
+  }
+}
